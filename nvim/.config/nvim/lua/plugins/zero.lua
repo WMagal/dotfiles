@@ -1,9 +1,10 @@
-local project = vim.fs.normalize(
-    vim.fn.expand("~/projects/zero.vim/")
-)
+-- local project = vim.fs.normalize(
+--    vim.fn.expand("~/projects/zero.vim/")
+-- )
 return {
     {
-        dir      = vim.fn.expand("~/projects/zero.vim"),
+        "WMagal/zero.vim",
+        branch   = "feat/telescope",
         name     = "zero.vim",
         lazy     = false,
         priority = 1000,
